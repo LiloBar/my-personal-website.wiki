@@ -1,0 +1,260 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 300;
+  background-color: rgba(38,107,204,.30);
+}
+
+header {
+  padding: 10px;
+  background-color: white;
+
+}
+@media(max-width: 650px){
+  h1 {
+    font-size: 11px;
+  }
+}
+
+header .row,
+footer .row {
+  display: flex;
+  align-items: center;
+  text-shadow: 0 2px 0 black;
+}
+
+header h1 {
+  font-weight: 700;
+  margin: 0;
+  text-shadow: 0 1px 0 grey;
+  font-family: serif;
+  color: rgba(0,0,0,0.5);
+  font-size: 50px;
+  display: inline;
+  
+}
+
+header nav {
+  display: flex;
+  justify-content: flex-end;
+}
+
+header p {
+  padding: 0;
+  margin: 0 60px;
+  display: flex;
+  justify-content: flex-end;
+  font-size: 35px;
+  text-decoration: none;
+}
+
+.jumbotron {
+  display: flex;
+  align-items: center;
+  background-image: url('749');
+  background-size: cover;
+  border-radius: 10px;
+  color: #ffffff;
+  height: 500px;
+  text-shadow: 0.25px 0.25px 0.25px #000000;
+}
+
+.jumbotron h2 {
+  font-size: 60px;
+  font-weight: 700;
+  margin: 0;
+  color: #fff;
+}
+
+.jumbotron h3 {
+  margin: 0 0 20px;
+  color: #fff;
+}
+
+section .row img {
+  margin: 0 0 30px;
+  width: 100%;
+}
+
+.col-md-6 {
+  margin: 0 0 30px;
+}
+
+.btn.btn-primary {
+  border-radius: 2px;
+  border: 0px;
+  color: #fbd1d5;
+  text-shadow: none;
+  background-color: #ffffff;
+}
+
+.btn.btn-primary:hover {
+  color: #ffffff;
+  background-color: #fbd1d5;
+}
+
+.btn-secondary {
+  background-color: #E8DFE0;
+  color: #ffffff;
+  margin: 0 0 30px;
+}
+
+footer {
+  font-size: 12px;
+  padding: 20px 0;
+}
+
+footer .col-sm-8 {
+  display: flex;
+  justify-content: flex-end;
+  color: grey;
+  
+}
+.social {
+  height: 40px;
+  width: 40px;
+  display: flex;
+  top: 0;
+}
+..contact-btn {
+  float: right;
+  
+}
+a {
+  text-decoration: none;
+  color: grey;
+}
+a:hover {
+ 
+  color: white;
+}
+
+.contact-btn a {
+  
+  cursor: pointer;
+  margin-right: 30px;
+  padding: 8px 18px;
+  border: 1px solid #204156;
+  position: relative;
+
+}
+
+.contact-btn a:active {
+  top: 2px;
+
+}
+
+
+footer ul {
+  list-style: none;
+}
+
+footer li img {
+  width: 32px;
+  height: 32px;
+}
+.name {
+  color: grey;
+  font-weight: bold;
+  font-size: 2em;
+  text-align: center;
+  margin-top: -70px;
+  font-family: serif;
+}
+
+.page-description {
+  color: grey;
+  
+  padding: 80px;
+}
+/*inputs*/
+input {
+  border: 0;
+  padding: 10px;
+  font-size: 20px;
+  border-radius: 50px;
+
+}
+input[type="submit"] {
+  background-color: rgba(38,107,204,.30);
+  color: white;
+}
+.inputs {
+
+}
+.about {
+  
+  display: flex;
+  margin: auto;
+}
+/*slideshow*/
+* {box-sizing:border-box}
+body {font-family: Verdana,sans-serif;margin:0}
+
+/* Slideshow container */
+.slideshow-container {
+  max-width: 1000px;
+  position: relative;
+  margin: auto;
+  height: 750px;
+  width: 700px;
+  
+}
+
+/* Caption text */
+.text {
+  color: grey;
+  font-size: 15px;
+  padding: 8px 12px;
+  position: absolute;
+  bottom: 8px;
+  width: 100%;
+  text-align: center;
+}
+
+/* Number text (1/7 etc) */
+.numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+/* The dots/bullets/indicators */
+.dot {
+  height: 13px;
+  width: 13px;
+  margin: 0 2px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+  bottom: 18px;
+}
+
+.active {
+  background-color: #717171;
+}
+
+/* Fading animation */
+.fade {
+  -webkit-animation-name: fade;
+  -webkit-animation-duration: 1.5s;
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@-webkit-keyframes fade {
+  from {opacity: .4}
+  to {opacity: 1}
+}
+
+@keyframes fade {
+  from {opacity: .4}
+  to {opacity: 1}
+}
+
+/* On smaller screens, decrease text size */
+@media only screen and (max-width: 300px) {
+  .text {font-size: 11px}
+}
